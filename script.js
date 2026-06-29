@@ -1,4 +1,3 @@
-// Busca o endereço pelo CEP ao sair do campo
 document.getElementById("cep").addEventListener("blur", function () {
     const cep = this.value.replace(/\D/g, "");
 
@@ -22,7 +21,6 @@ document.getElementById("cep").addEventListener("blur", function () {
         });
 });
 
-// Formata o CEP automaticamente enquanto digita
 document.getElementById("cep").addEventListener("input", function () {
     let valor = this.value.replace(/\D/g, ""); // remove tudo que não é número
     if (valor.length > 5) {
@@ -30,7 +28,6 @@ document.getElementById("cep").addEventListener("input", function () {
     }
     this.value = valor;
 });
-// Envia o formulário e exibe resumo
 
 document.getElementById("addressForm").addEventListener("submit", function (event) {
     event.preventDefault();
